@@ -130,19 +130,13 @@ export default function HomePage() {
               <Link
                 key={q.label}
                 to={q.href}
-                className="group flex flex-col items-center text-center gap-2 p-2.5 sm:p-3 rounded-xl hover:bg-navy-950/[0.03] transition-colors"
+                className="group flex flex-col items-center text-center gap-1.5 sm:gap-2 p-2 sm:p-3 rounded-xl hover:bg-navy-950/[0.03] transition-colors"
               >
                 <div className="w-10 h-10 sm:w-11 sm:h-11 rounded-full bg-navy-950/[0.05] text-navy-800 group-hover:bg-green-600 group-hover:text-white flex items-center justify-center transition-colors shrink-0">
                   <q.icon size={18} />
                 </div>
-                <span className="text-[10.5px] sm:text-[11.5px] font-semibold text-navy-800 leading-tight hidden sm:block">{q.label}</span>
+                <span className="text-[9.5px] sm:text-[11.5px] font-semibold text-navy-800 leading-tight">{q.label}</span>
               </Link>
-            ))}
-          </div>
-          {/* Mobile labels row */}
-          <div className="grid grid-cols-5 gap-2 mt-1 sm:hidden">
-            {quickAccessButtons.map((q) => (
-              <p key={q.label} className="text-[9.5px] font-semibold text-navy-700/70 text-center leading-tight px-0.5">{q.label}</p>
             ))}
           </div>
         </div>
